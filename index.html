@@ -1469,6 +1469,66 @@
           </div>
         </article>
 
+        <!-- Card 8: Doce Infância -->
+        <article class="card" id="doce-infancia">
+          <div class="photo" style="background-image: url('doce-infancia-capa.jpg');"
+            onclick="openModal('modal-doce-infancia')"></div>
+          <div class="cardbody">
+            <div class="tag">Experiência • Nostalgia & Afeto</div>
+            <div class="card-title">
+              <h3>Doce Infância</h3>
+              <a href="#doce-infancia" class="share-action" id="share-button"
+                onclick="shareButton({ title: 'Doce Infância', text: 'Confira esta cesta!', url: window.location.href + '#doce-infancia' }, 'modal-doce-infancia')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <path d="m8.7 10.7 6.6-4.4" />
+                  <path d="m8.7 13.3 6.6 4.4" />
+                </svg>
+              </a>
+            </div>
+            <p>Um mix nostálgico de gostosuras clássicas para adoçar o dia e despertar boas memórias.</p>
+            <div class="details">Caixa Cartonada • Balão Personalizável</div>
+            <div class="price">R$ 130,00</div>
+            <div class="card-actions">
+              <button class="btn btn-outline" onclick="openModal('modal-doce-infancia')">Ver Detalhes</button>
+              <button class="btn btn-primary" onclick="openAddonModal('Doce Infância')">Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 9: Boas Festas -->
+        <article class="card" id="boas-festas">
+          <div class="photo" style="background-image: url('boas-festas-capa.jpg');"
+            onclick="openModal('modal-boas-festas')"></div>
+          <div class="cardbody">
+            <div class="tag">Fim de Ano • Celebração Especial</div>
+            <div class="card-title">
+              <h3>Boas Festas</h3>
+              <a href="#boas-festas" class="share-action" id="share-button"
+                onclick="shareButton({ title: 'Boas Festas', text: 'Confira esta cesta!', url: window.location.href + '#boas-festas' }, 'modal-boas-festas')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <path d="m8.7 10.7 6.6-4.4" />
+                  <path d="m8.7 13.3 6.6 4.4" />
+                </svg>
+              </a>
+            </div>
+            <p>Uma seleção especial para celebrar as festas de fim de ano com mini chocotone, chocolates, castanhas e vinho.</p>
+            <div class="details">Caixa Cartonada Personalizada • Alças em Couro Sintético</div>
+            <div class="price">R$ 150,00</div>
+            <div class="card-actions">
+              <button class="btn btn-outline" onclick="openModal('modal-boas-festas')">Ver Detalhes</button>
+              <button class="btn btn-primary" onclick="openAddonModal('Boas Festas')">Pedir</button>
+            </div>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -1906,6 +1966,109 @@
     </div>
   </div>
 
+  <!-- Modal Doce Infância -->
+  <div class="modal-backdrop" id="modal-doce-infancia">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('modal-doce-infancia')">&times;</button>
+      <div class="modal-title">
+        <h2>Doce Infância</h2>
+        <a href="#doce-infancia"
+          onclick="shareButton({ title: 'Doce Infância', text: 'Confira esta cesta!', url: window.location.href + '#doce-infancia' }, 'modal-doce-infancia')">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <path d="m8.7 10.7 6.6-4.4" />
+            <path d="m8.7 13.3 6.6 4.4" />
+          </svg>
+        </a>
+      </div>
+      <div class="modal-grid">
+        <div>
+          <div class="modal-gallery-main" id="main-img-doce-infancia"
+            style="background-image: url('doce-infancia-capa.jpg');"></div>
+          <div class="modal-gallery-thumbs">
+            <div class="modal-thumb" style="background-image: url('doce-infancia-capa.jpg');"
+              onclick="changeImage('main-img-doce-infancia', 'doce-infancia-capa.jpg')"></div>
+            <div class="modal-thumb" style="background-image: url('doce-infancia-foto2.jpg');"
+              onclick="changeImage('main-img-doce-infancia', 'doce-infancia-foto2.jpg')"></div>
+            <div class="modal-thumb" style="background-image: url('doce-infancia-foto3.jpg');"
+              onclick="changeImage('main-img-doce-infancia', 'doce-infancia-foto3.jpg')"></div>
+          </div>
+        </div>
+        <div>
+          <p>Uma seleção divertida e nostálgica em caixa cartonada com balão personalizável para encantar em qualquer idade.</p>
+          <strong>O que está incluído nesta cesta:</strong>
+          <ul class="items-list">
+            <li>Caixa cartonada com balão personalizável</li>
+            <li>Batata Ruffles</li>
+            <li>Balinhas Fini</li>
+            <li>M&amp;M's</li>
+            <li>Snickers</li>
+            <li>Kinder Joy</li>
+            <li>Mini Oreos</li>
+            <li>KitKat</li>
+            <li>Cartão personalizado com sua mensagem</li>
+          </ul>
+          <div class="price">R$ 130,00</div>
+          <button class="btn btn-primary" style="width:100%;"
+            onclick="closeModal('modal-doce-infancia'); openAddonModal('Doce Infância');">Avançar para Pedido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Boas Festas -->
+  <div class="modal-backdrop" id="modal-boas-festas">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('modal-boas-festas')">&times;</button>
+      <div class="modal-title">
+        <h2>Boas Festas</h2>
+        <a href="#boas-festas"
+          onclick="shareButton({ title: 'Boas Festas', text: 'Confira esta cesta!', url: window.location.href + '#boas-festas' }, 'modal-boas-festas')">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <path d="m8.7 10.7 6.6-4.4" />
+            <path d="m8.7 13.3 6.6 4.4" />
+          </svg>
+        </a>
+      </div>
+      <div class="modal-grid">
+        <div>
+          <div class="modal-gallery-main" id="main-img-boas-festas"
+            style="background-image: url('boas-festas-capa.jpg');"></div>
+          <div class="modal-gallery-thumbs">
+            <div class="modal-thumb" style="background-image: url('boas-festas-capa.jpg');"
+              onclick="changeImage('main-img-boas-festas', 'boas-festas-capa.jpg')"></div>
+            <div class="modal-thumb" style="background-image: url('boas-festas-foto2.jpg');"
+              onclick="changeImage('main-img-boas-festas', 'boas-festas-foto2.jpg')"></div>
+            <div class="modal-thumb" style="background-image: url('boas-festas-foto3.jpg');"
+              onclick="changeImage('main-img-boas-festas', 'boas-festas-foto3.jpg')"></div>
+          </div>
+        </div>
+        <div>
+          <p>Uma opção elegante e festiva pensada para as comemorações de fim de ano em caixa cartonada personalizada com alças de couro sintético.</p>
+          <strong>O que está incluído nesta cesta:</strong>
+          <ul class="items-list">
+            <li>Caixa cartonada personalizada com alças de couro sintético</li>
+            <li>Mini chocotone</li>
+            <li>Barra de chocolate Talento</li>
+            <li>Bomboniere com castanhas</li>
+            <li>Vinho 375ml</li>
+            <li>Cartão personalizado com sua mensagem</li>
+          </ul>
+          <div class="price">R$ 150,00</div>
+          <button class="btn btn-primary" style="width:100%;"
+            onclick="closeModal('modal-boas-festas'); openAddonModal('Boas Festas');">Avançar para Pedido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- JANELA / MODAL DE PEDIDO (ENTREGA + ADICIONAIS) -->
   <div class="modal-backdrop" id="modal-adicionais">
     <div class="modal-content addon-modal-content">
@@ -2080,7 +2243,9 @@
       "Café Especial de Aniversário": 269.00,
       "Café Cristal M": 290.00,
       "Café Te Amo": 280.00,
-      "Café Teens": 200.00
+      "Café Teens": 200.00,
+      "Doce Infância": 130.00,
+      "Boas Festas": 150.00
     };
 
     var deliveryFee = 15.00;
