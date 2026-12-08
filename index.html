@@ -1253,6 +1253,37 @@
           lista completa de itens de cada cesta.</p>
       </div>
       <div class="product-grid">
+ 
+
+        <!-- Card 9: Boas Festas -->
+        <article class="card" id="boas-festas">
+          <div class="photo" style="background-image: url('boas-festas-capa.jpg');"
+            onclick="openModal('modal-boas-festas')"></div>
+          <div class="cardbody">
+            <div class="tag">Fim de Ano • Celebração Especial</div>
+            <div class="card-title">
+              <h3>Boas Festas</h3>
+              <a href="#boas-festas" class="share-action" id="share-button"
+                onclick="shareButton({ title: 'Boas Festas', text: 'Confira esta cesta!', url: window.location.href + '#boas-festas' }, 'modal-boas-festas')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <path d="m8.7 10.7 6.6-4.4" />
+                  <path d="m8.7 13.3 6.6 4.4" />
+                </svg>
+              </a>
+            </div>
+            <p>Uma seleção especial para celebrar as festas de fim de ano com mini chocotone, chocolates, castanhas e vinho.</p>
+            <div class="details">Caixa Cartonada Personalizada • Alças em Couro Sintético</div>
+            <div class="price">R$ 150,00</div>
+            <div class="card-actions">
+              <button class="btn btn-outline" onclick="openModal('modal-boas-festas')">Ver Detalhes</button>
+              <button class="btn btn-primary" onclick="openAddonModal('Boas Festas')">Pedir</button>
+            </div>
+          </div>
+        </article>
 
         <!-- Card 1 -->
         <article class="card" id="cafe-individual">
@@ -1282,6 +1313,35 @@
             <div class="card-actions">
               <button class="btn btn-outline" onclick="openModal('modal-individual')">Ver Detalhes</button>
               <button class="btn btn-primary" onclick="openAddonModal('Café Individual')">Pedir</button>
+            </div>
+          </div>
+        </article>
+         <!-- Card 8: Doce Infância -->
+        <article class="card" id="doce-infancia">
+          <div class="photo" style="background-image: url('doce-infancia-capa.jpg');"
+            onclick="openModal('modal-doce-infancia')"></div>
+          <div class="cardbody">
+            <div class="tag">Experiência • Nostalgia & Afeto</div>
+            <div class="card-title">
+              <h3>Doce Infância</h3>
+              <a href="#doce-infancia" class="share-action" id="share-button"
+                onclick="shareButton({ title: 'Doce Infância', text: 'Confira esta cesta!', url: window.location.href + '#doce-infancia' }, 'modal-doce-infancia')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <path d="m8.7 10.7 6.6-4.4" />
+                  <path d="m8.7 13.3 6.6 4.4" />
+                </svg>
+              </a>
+            </div>
+            <p>Um mix nostálgico de gostosuras clássicas para adoçar o dia e despertar boas memórias.</p>
+            <div class="details">Caixa Cartonada • Balão Personalizável</div>
+            <div class="price">R$ 130,00</div>
+            <div class="card-actions">
+              <button class="btn btn-outline" onclick="openModal('modal-doce-infancia')">Ver Detalhes</button>
+              <button class="btn btn-primary" onclick="openAddonModal('Doce Infância')">Pedir</button>
             </div>
           </div>
         </article>
@@ -1469,66 +1529,7 @@
           </div>
         </article>
 
-        <!-- Card 8: Doce Infância -->
-        <article class="card" id="doce-infancia">
-          <div class="photo" style="background-image: url('doce-infancia-capa.jpg');"
-            onclick="openModal('modal-doce-infancia')"></div>
-          <div class="cardbody">
-            <div class="tag">Experiência • Nostalgia & Afeto</div>
-            <div class="card-title">
-              <h3>Doce Infância</h3>
-              <a href="#doce-infancia" class="share-action" id="share-button"
-                onclick="shareButton({ title: 'Doce Infância', text: 'Confira esta cesta!', url: window.location.href + '#doce-infancia' }, 'modal-doce-infancia')">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                  stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="18" cy="5" r="3" />
-                  <circle cx="6" cy="12" r="3" />
-                  <circle cx="18" cy="19" r="3" />
-                  <path d="m8.7 10.7 6.6-4.4" />
-                  <path d="m8.7 13.3 6.6 4.4" />
-                </svg>
-              </a>
-            </div>
-            <p>Um mix nostálgico de gostosuras clássicas para adoçar o dia e despertar boas memórias.</p>
-            <div class="details">Caixa Cartonada • Balão Personalizável</div>
-            <div class="price">R$ 130,00</div>
-            <div class="card-actions">
-              <button class="btn btn-outline" onclick="openModal('modal-doce-infancia')">Ver Detalhes</button>
-              <button class="btn btn-primary" onclick="openAddonModal('Doce Infância')">Pedir</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 9: Boas Festas -->
-        <article class="card" id="boas-festas">
-          <div class="photo" style="background-image: url('boas-festas-capa.jpg');"
-            onclick="openModal('modal-boas-festas')"></div>
-          <div class="cardbody">
-            <div class="tag">Fim de Ano • Celebração Especial</div>
-            <div class="card-title">
-              <h3>Boas Festas</h3>
-              <a href="#boas-festas" class="share-action" id="share-button"
-                onclick="shareButton({ title: 'Boas Festas', text: 'Confira esta cesta!', url: window.location.href + '#boas-festas' }, 'modal-boas-festas')">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                  stroke="#b08a58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="18" cy="5" r="3" />
-                  <circle cx="6" cy="12" r="3" />
-                  <circle cx="18" cy="19" r="3" />
-                  <path d="m8.7 10.7 6.6-4.4" />
-                  <path d="m8.7 13.3 6.6 4.4" />
-                </svg>
-              </a>
-            </div>
-            <p>Uma seleção especial para celebrar as festas de fim de ano com mini chocotone, chocolates, castanhas e vinho.</p>
-            <div class="details">Caixa Cartonada Personalizada • Alças em Couro Sintético</div>
-            <div class="price">R$ 150,00</div>
-            <div class="card-actions">
-              <button class="btn btn-outline" onclick="openModal('modal-boas-festas')">Ver Detalhes</button>
-              <button class="btn btn-primary" onclick="openAddonModal('Boas Festas')">Pedir</button>
-            </div>
-          </div>
-        </article>
-
+      
       </div>
     </div>
   </section>
